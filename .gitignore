@@ -1,0 +1,6 @@
+﻿work/data/
+work/checkpoints/
+__pycache__/
+*.pyc
+.vscode/
+.env
